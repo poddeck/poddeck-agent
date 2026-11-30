@@ -69,7 +69,7 @@ dependencies {
 
   implementation("io.poddeck:common:1.0.0-SNAPSHOT")
 
-  implementation("com.marcnuri.helm-java:helm-java:0.0.21")
+  implementation("com.marcnuri.helm-java:helm-java:0.0.23")
 }
 
 tasks.test {
