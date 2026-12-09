@@ -51,7 +51,7 @@ dependencies {
   constraints {
     implementation("org.bouncycastle:bcprov-jdk18on:1.87")
     implementation("org.bouncycastle:bcpkix-jdk18on:1.87")
-    implementation("org.bouncycastle:bcutil-jdk18on:1.86")
+    implementation("org.bouncycastle:bcutil-jdk18on:1.87")
 
     // Patch transitive jackson-databind 2.21.3 (via client-java) for
     // CVE-2026-54512/-54513 (PolymorphicTypeValidator bypasses, fixed in 2.21.4).
