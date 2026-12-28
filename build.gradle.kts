@@ -42,7 +42,7 @@ dependencies {
   implementation("io.grpc:grpc-protobuf:1.86.0")
   implementation("io.grpc:grpc-netty:1.86.0")
 
-  implementation(platform("io.netty:netty-bom:4.2.21.Final"))
+  implementation(platform("io.netty:netty-bom:4.2.22.Final"))
   implementation("com.google.protobuf:protobuf-java:4.37.1")
 
   implementation("io.kubernetes:client-java:28.0.0")
